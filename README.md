@@ -1,0 +1,2 @@
+# Operadores Lógicos
+Exercícios Cloncluídos
